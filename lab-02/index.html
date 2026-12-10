@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPIT-405 lab 2</title>
+</head>
+<body>
+    <h1>Lab 2: HTML</h1>
+
+    <p>Visit the course website: <a href="https://cpit405.gitlab.io" target="_blank">CPIT-405 Official Site</a></p>
+
+    <p>HTML (HyperText Markup Language) is the standard markup language used to structure content on the web.</p>
+    <hr>
+    <p>Separating content into logical paragraphs and horizontal rules improves readability for users and browsers.</p>
+
+    <h2>Clickable Image</h2>
+    <a href="https://cpit405.gitlab.io" target="_blank">
+        <img src="https://cpit405.gitlab.io/images/KAU_logo.png" alt="King Abdulaziz University Logo" width="150">
+    </a>
+
+    <h2>Text Formatting Paragraphs</h2>
+    <p>This paragraph demonstrates the <strong>strong</strong> tag for important text.</p>
+    <p>This paragraph demonstrates the <em>emphasis (em)</em> tag for stressed text.</p>
+    <p>This paragraph demonstrates the <sup>superscript (sup)</sup> tag, such as 2<sup>10</sup> = 1024.</p>
+    <p>This paragraph demonstrates the <sub>subscript (sub)</sub> tag, such as H<sub>2</sub>O.</p>
+    <p>This paragraph demonstrates the <span style="color: #0b5ed7; font-weight: bold;">span</span> inline container tag.</p>
+
+    <h1>Heading elements</h1>
+    <h2>Summary</h2>
+    <p>Some text here...</p>
+    <h2>Examples</h2>
+    <h3>Example 1</h3>
+    <p>Some text here...</p>
+    <h3>Example 2</h3>
+    <p>Some text here...</p>
+    <h2>See also</h2>
+    <p>Some text here...</p>
+
+    <h2>Lists</h2>
+    <h3>Ordered List</h3>
+    <ol>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+    </ol>
+
+    <h3>Unordered List</h3>
+    <ul>
+        <li>Frontend Development</li>
+        <li>Backend Development</li>
+        <li>Database Management</li>
+    </ul>
+
+    <h3>Definition List</h3>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language, used to structure web pages.</dd>
+        <dt>HTTP</dt>
+        <dd>HyperText Transfer Protocol, used for communication between client and server.</dd>
+    </dl>
+
+    <h2>Web Technologies Table</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Basics</th>
+                <th>Front-end Frameworks</th>
+                <th>Server-side frameworks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HTML</td>
+                <td>React</td>
+                <td>Spring</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Angular</td>
+                <td>Django</td>
+            </tr>
+            <tr>
+                <td>JS</td>
+                <td>Vue</td>
+                <td>Laravel</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Login Form</h2>
+    <form action="#" method="post">
+        <div>
+            <label for="login">Login:</label>
+            <input type="text" id="login" name="login" required>
+        </div>
+        <br>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

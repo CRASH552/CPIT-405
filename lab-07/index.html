@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPIT-405 Lab 7: Unsplash API Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Unsplash Image Search</h1>
+        <p>Demonstrating XMLHttpRequest (XHR), Fetch with Promises, and Fetch with Async/Await</p>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+            <input
+                type="password"
+                id="api-key"
+                placeholder="Paste your Unsplash Access Key (Client-ID)"
+            >
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search images (e.g., mountains, cars, coffee)..."
+            >
+        </div>
+
+        <div class="buttons">
+            <button id="xhr-btn" type="button">Search using XHR</button>
+            <button id="fetch-promise-btn" type="button">Search using Fetch (Promises)</button>
+            <button id="fetch-async-btn" type="button">Search using Fetch (Async/Await)</button>
+        </div>
+
+        <p id="status" class="status"></p>
+        <section id="results" class="gallery"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
